@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathin — GXora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+  <header class="header">
+    <a href="../" class="logo">GXora</a>
+    <div class="lang-switch">
+      <button id="lang-ru" class="lang-btn active">RU</button>
+      <button id="lang-en" class="lang-btn">EN</button>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="../#projects" class="nav-item">&lt; projects</a>
+  </nav>
+
+  <main>
+    <section class="section section-about">
+      <div class="section-inner">
+        <p class="prompt">@gxora:~$ cat mathin.md</p>
+        <div class="page-title">
+          <h1>Mathin</h1>
+          <span class="badge status-actively" data-i18n="status"></span>
+        </div>
+        <p class="body-text" data-i18n="intro"></p>
+      </div>
+    </section>
+
+    <section class="section section-projects">
+      <div class="section-inner">
+        <p class="prompt">@gxora:~$ ls features/</p>
+        <ul class="feature-list">
+          <li data-i18n="featureChat"></li>
+          <li data-i18n="featureVisual"></li>
+          <li data-i18n="featureFormulas"></li>
+          <li data-i18n="featureSolutions"></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="copyright">© 2026 GXora</p>
+    <a href="https://t.me/sudocxer" class="contact-link"><span data-i18n="contactLabel"></span> → @sudocxer</a>
+  </footer>
+
+  <script src="page.js?v=1" defer></script>
+</body>
+</html>

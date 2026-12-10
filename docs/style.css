@@ -194,3 +194,29 @@ main { flex: 1; display: flex; flex-direction: column; }
 
 .copyright { margin: 0; font-size: 14px; color: #8a8a8a; }
 .contact-link { font-size: 14px; }
+
+a.logo, a.logo:hover { color: var(--textcolor); }
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.page-title h1 { margin: 0; font-size: 29px; color: #e8e8e8; }
+
+.feature-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.feature-list li::marker { color: var(--accent); }
+
+main > .section-projects:last-child { flex: 1; }
