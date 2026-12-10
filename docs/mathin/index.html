@@ -6,7 +6,7 @@
 <title>Mathin — GXora</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=2">
+<link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
   <header class="header">
@@ -27,7 +27,10 @@
         <p class="prompt">@gxora:~$ cat mathin.md</p>
         <div class="page-title">
           <h1>Mathin</h1>
-          <span class="badge status-actively" data-i18n="status"></span>
+          <span class="badge-group">
+            <span class="badge status-actively" data-i18n="status"></span>
+            <span class="badge status-concept" data-i18n="stage"></span>
+          </span>
         </div>
         <p class="body-text" data-i18n="intro"></p>
       </div>
@@ -35,13 +38,28 @@
 
     <section class="section section-projects">
       <div class="section-inner">
-        <p class="prompt">@gxora:~$ ls features/</p>
+        <p class="prompt">@gxora:~$ cat how-it-works.md</p>
+        <p class="body-text" data-i18n="howCanvas"></p>
+        <p class="body-text" data-i18n="howTogether"></p>
+      </div>
+    </section>
+
+    <section class="section section-news">
+      <div class="section-inner">
+        <p class="prompt">@gxora:~$ ls modes/</p>
+        <p class="body-text" data-i18n="aiCan"></p>
         <ul class="feature-list">
-          <li data-i18n="featureChat"></li>
-          <li data-i18n="featureVisual"></li>
-          <li data-i18n="featureFormulas"></li>
-          <li data-i18n="featureSolutions"></li>
+          <li data-i18n="aiTeach"></li>
+          <li data-i18n="aiSolve"></li>
         </ul>
+        <p class="body-text" data-i18n="aiPlan"></p>
+      </div>
+    </section>
+
+    <section class="section section-projects">
+      <div class="section-inner">
+        <p class="prompt">@gxora:~$ cat author.txt</p>
+        <p class="body-text" data-i18n="authorNote"></p>
       </div>
     </section>
   </main>
@@ -51,6 +69,6 @@
     <a href="https://t.me/sudocxer" class="contact-link"><span data-i18n="contactLabel"></span> → @sudocxer</a>
   </footer>
 
-  <script src="page.js?v=1" defer></script>
+  <script src="page.js?v=2" defer></script>
 </body>
 </html>

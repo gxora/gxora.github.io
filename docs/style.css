@@ -205,6 +205,8 @@ a.logo, a.logo:hover { color: var(--textcolor); }
   margin-bottom: 18px;
 }
 
+.badge-group { display: flex; flex-wrap: wrap; gap: 9px; }
+
 .page-title h1 { margin: 0; font-size: 29px; color: #e8e8e8; }
 
 .feature-list {
@@ -218,5 +220,9 @@ a.logo, a.logo:hover { color: var(--textcolor); }
 }
 
 .feature-list li::marker { color: var(--accent); }
+
+.body-text + .body-text,
+.body-text + .feature-list,
+.feature-list + .body-text { margin-top: 18px; }
 
 main > .section-projects:last-child { flex: 1; }
